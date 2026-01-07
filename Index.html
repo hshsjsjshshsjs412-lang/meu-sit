@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brasil Play Star | Login</title>
+    <style>
+        :root {
+            --bg-body: #0a0b0d;      /* Fundo geral */
+            --bg-card: #121317;      /* Fundo do card */
+            --bg-input: #1a1b21;     /* Fundo dos campos */
+            --primary-red: #ff3333;  /* Vermelho Brasil */
+            --primary-blue: #47a7ff; /* Azul Star */
+            --text-main: #ffffff;
+            --text-dim: #6d7075;     /* Texto cinza pequeno */
+            --btn-gray: #1f2128;     /* Cor do botão entrar */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            font-family: 'Inter', -apple-system, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .login-wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+        }
+
+        /* --- LOGO --- */
+        .logo-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .logo-brasil {
+            color: var(--primary-red);
+            font-size: 28px;
+            font-weight: 900;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .logo-star {
+            font-size: 42px;
+            font-weight: 900;
+            font-style: italic;
+            margin: -5px 0 0 0;
+            letter-spacing: -2px;
+        }
+
+        .logo-star span {
+            color: var(--primary-blue);
+        }
+
+        .logo-sub {
+            color: var(--primary-red);
+            font-size: 8px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        /* --- CARD --- */
+        .card {
+            background-color: var(--bg-card);
+            padding: 35px 25px;
+            border-radius: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 26px;
+            font-weight: 800;
+            margin: 0 0 5px 0;
+        }
+
+        .signup-text {
+            color: var(--text-dim);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .signup-text a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        /* --- INPUTS --- */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .label-req {
+            color: var(--primary-red);
+            font-size: 9px;
+            margin-left: 5px;
+        }
+
+        input[type="email"], 
+        input[type="password"] {
+            width: 100%;
+            background-color: var(--bg-input);
+            border: none;
+            padding: 16px;
+            border-radius: 6px;
+            color: white;
+            box-sizing: border-box;
+            outline: none;
+        }
+
+        input::placeholder {
+            color: #3f4147;
+        }
+
+        /* --- CHECKBOX --- */
+        .remember-section {
+            margin: 20px 0 30px 0;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .checkbox-container input {
+            accent-color: var(--primary-red);
+            margin-right: 10px;
+            width: 18px;
+            height: 18px;
+        }
+
+        .disclaimer {
+            font-size: 11px;
+            color: #4a4d53;
+            margin-left: 28px;
+            margin-top: 5px;
+        }
+
+        /* --- BUTTON --- */
+        .btn-submit {
+            width: 100%;
+            background-color: var(--btn-gray);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 50px; /* Estilo pílula igual à imagem */
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover {
+            background-color: #2a2d36;
+        }
+
+        .forgot-pass {
+            text-align: right;
+            margin-top: 15px;
+        }
+
+        .forgot-pass a {
+            color: var(--text-dim);
+            font-size: 12px;
+            text-decoration: none;
+        }
+
+        .forgot-pass a:hover {
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-wrapper">
+        <header class="logo-header">
+            <h1 class="logo-brasil">BRASIL</h1>
+            <h1 class="logo-star">PLAY <span>STAR</span></h1>
+        </header>
+
+        <main class="card">
+            <h2>Entre</h2>
+            <p class="signup-text">Ainda não tem uma conta? <a href="#">Cadastre-se</a></p>
+
+            <form action="#">
+                <div class="form-group">
+                    <label>Endereço de email <span class="label-req">OBRIGATÓRIO</span></label>
+                    <input type="email" placeholder="Endereço de email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Senha <span class="label-req">OBRIGATÓRIO</span></label>
+                    <input type="password" placeholder="Senha" required>
+                </div>
+
+                <div class="remember-section">
+                    <label class="checkbox-container">
+                        <input type="checkbox" checked>
+                        Lembrar dados
+                    </label>
+                    <p class="disclaimer">Não recomendado para computadores públicos</p>
+                </div>
+
+                <button type="submit" class="btn-submit">Entrar</button>
+
+                <div class="forgot-pass">
+                    <a href="#">Esqueceu sua senha?</a>
+                </div>
+            </form>
+        </main>
+    </div>
+
+</body>
+</html>
